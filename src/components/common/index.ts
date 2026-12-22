@@ -1,0 +1,1 @@
+export { DismissibleTip } from './DismissibleTip';

@@ -1,0 +1,59 @@
+:root {
+  /* Architectural Studio Cool-Neutral System (60% canvas / 30% structural / 10% accent) */
+  --vd-canvas: #f3f4f6;
+  --vd-surface: #ffffff;
+  --vd-surface-subtle: #f8f9fb;
+  --vd-surface-muted: #ebeef2;
+  --vd-ink: #111318;
+  --vd-ink-secondary: #3f4552;
+  --vd-ink-muted: #666d7c;
+  --vd-border: #e1e4ea;
+  --vd-border-strong: #cdd2dc;
+
+  /* Precision Studio Cobalt Accent */
+  --vd-accent: #2457f5;
+  --vd-accent-hover: #1b46cc;
+  --vd-accent-soft: rgba(36, 87, 245, 0.08);
+
+  /* Stage & Semantic States (never hue-only) */
+  --vd-stage-paper: #f7f8fa;
+  --vd-stage-grid: rgba(17, 19, 24, 0.055);
+  --vd-stage-dark: #111317;
+  --vd-success: #0f7a47;
+  --vd-success-soft: rgba(15, 122, 71, 0.09);
+  --vd-warning: #a86209;
+  --vd-danger: #c62f28;
+  --vd-danger-soft: rgba(198, 47, 40, 0.08);
+
+  /* Elevation */
+  --vd-shadow-sm: 0 1px 2px rgba(17, 19, 24, 0.04);
+  --vd-shadow-lg: 0 12px 32px rgba(17, 19, 24, 0.14);
+}
+
+.dark {
+  --vd-canvas: #0c0e12;
+  --vd-surface: #13161c;
+  --vd-surface-subtle: #181c23;
+  --vd-surface-muted: #1f242e;
+  --vd-ink: #f1f3f7;
+  --vd-ink-secondary: #c4cad4;
+  --vd-ink-muted: #8b93a3;
+  --vd-border: #242934;
+  --vd-border-strong: #323947;
+
+  --vd-accent: #5280ff;
+  --vd-accent-hover: #6d94ff;
+  --vd-accent-soft: rgba(82, 128, 255, 0.14);
+
+  --vd-stage-paper: #161920;
+  --vd-stage-grid: rgba(241, 243, 247, 0.05);
+  --vd-stage-dark: #0a0c0f;
+  --vd-success: #34c27c;
+  --vd-success-soft: rgba(52, 194, 124, 0.14);
+  --vd-warning: #e59b3a;
+  --vd-danger: #f0645c;
+  --vd-danger-soft: rgba(240, 100, 92, 0.12);
+
+  --vd-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --vd-shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.55);
+}

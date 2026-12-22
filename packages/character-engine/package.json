@@ -1,0 +1,12 @@
+{
+  "name": "@vectordance/character-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-agnostic 2D SVG layered character skinning, cloth envelope, spring hair, and expression engine.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "sideEffects": false
+}

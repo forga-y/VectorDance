@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 680" fill="none">
+  <defs>
+    <!-- Primary Xuan-Paper Cream Silk Jacket Gradient (harmonized seamlessly with sleeves) -->
+    <linearGradient id="hr-bodice-pri" gradientUnits="userSpaceOnUse" x1="160" y1="144" x2="160" y2="328">
+      <stop offset="0%" stop-color="#FAF6EC"/>
+      <stop offset="52%" stop-color="#EFE9DC"/>
+      <stop offset="100%" stop-color="#DCD3C3"/>
+    </linearGradient>
+    <!-- Seamless Sleeve Jacquard Shading (matched luminance at shoulder) -->
+    <linearGradient id="hr-sleeve-grad" gradientUnits="userSpaceOnUse" x1="0" y1="-14" x2="0" y2="144">
+      <stop offset="0%" stop-color="#FAF6EC"/>
+      <stop offset="54%" stop-color="#EFE9DC"/>
+      <stop offset="100%" stop-color="#D7CEBE"/>
+    </linearGradient>
+    <!-- Soft Alpha Feather Masks for Inner Sleeve Shoulder Bridges -->
+    <linearGradient id="hr-mask-fade-l" gradientUnits="userSpaceOnUse" x1="7" y1="0" x2="18" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="hr-sleeve-mask-l" maskUnits="userSpaceOnUse" x="-18" y="-20" width="40" height="170">
+      <rect x="-18" y="-20" width="26" height="170" fill="#FFFFFF"/>
+      <rect x="7" y="-20" width="15" height="170" fill="url(#hr-mask-fade-l)"/>
+    </mask>
+    <linearGradient id="hr-mask-fade-r" gradientUnits="userSpaceOnUse" x1="-7" y1="0" x2="-18" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="hr-sleeve-mask-r" maskUnits="userSpaceOnUse" x="-22" y="-20" width="40" height="170">
+      <rect x="-8" y="-20" width="26" height="170" fill="#FFFFFF"/>
+      <rect x="-22" y="-20" width="15" height="170" fill="url(#hr-mask-fade-r)"/>
+    </mask>
+    <!-- Deep Jade-Pine Skirt Gradient -->
+    <linearGradient id="hr-skirt-front" gradientUnits="userSpaceOnUse" x1="160" y1="278" x2="160" y2="546">
+      <stop offset="0%" stop-color="#35453F"/>
+      <stop offset="48%" stop-color="#26342F"/>
+      <stop offset="100%" stop-color="#192320"/>
+    </linearGradient>
+    <linearGradient id="hr-skirt-back" gradientUnits="userSpaceOnUse" x1="160" y1="278" x2="160" y2="546">
+      <stop offset="0%" stop-color="#26332F"/>
+      <stop offset="100%" stop-color="#151D1A"/>
+    </linearGradient>
+    <!-- Soft Cylindrical Torso Depth (gentle below chest only, zero shoulder-edge darkening) -->
+    <linearGradient id="hr-torso-depth" gradientUnits="userSpaceOnUse" x1="118" y1="0" x2="202" y2="0">
+      <stop offset="0%" stop-color="#14110F" stop-opacity="0.04"/>
+      <stop offset="22%" stop-color="#14110F" stop-opacity="0.01"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="78%" stop-color="#14110F" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#14110F" stop-opacity="0.04"/>
+    </linearGradient>
+    <!-- Glossy Vertical-Spherical Hair Dome Gradient -->
+    <linearGradient id="hr-hair-dome" gradientUnits="userSpaceOnUse" x1="160" y1="42" x2="160" y2="128">
+      <stop offset="0%" stop-color="#251E26"/>
+      <stop offset="34%" stop-color="#3E3440"/>
+      <stop offset="68%" stop-color="#29222A"/>
+      <stop offset="100%" stop-color="#19141A"/>
+    </linearGradient>
+    <!-- Antique Gold Trim & Frog Buttons -->
+    <linearGradient id="hr-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5D4"/>
+      <stop offset="48%" stop-color="#C9A255"/>
+      <stop offset="100%" stop-color="#8C6D2E"/>
+    </linearGradient>
+    <!-- Bamboo Diamond Jacquard Pattern -->
+    <pattern id="hr-jacquard" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M 6 0 L 12 6 L 6 12 L 0 6 Z" fill="none" stroke="#C9A255" stroke-width="0.52" opacity="0.28"/>
+      <circle cx="6" cy="6" r="1.05" fill="#C9A255" opacity="0.34"/>
+    </pattern>
+    <!-- Subtle Inner Leg Skin Shading -->
+    <linearGradient id="hr-skin-leg" x1="0" y1="326" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7C8B8"/>
+      <stop offset="22%" stop-color="#F5DACA"/>
+      <stop offset="85%" stop-color="#F5DACA"/>
+      <stop offset="100%" stop-color="#EAD0C0"/>
+    </linearGradient>
+    <!-- Reusable Symmetrical Master Hand (wrist at 0,0, fingers down +Y, thumb on inner +X) -->
+    <g id="hr-hand-shape">
+      <path d="M -5.4 -6.0 L -5.6 2.5 C -6.8 6.8, -7.2 11.2, -6.8 14.8 C -6.6 19.6, -6.3 24.4, -5.8 27.6 C -5.5 29.0, -4.1 29.0, -3.8 27.5 C -3.4 24.0, -3.3 20.0, -3.0 16.6 C -2.8 15.8, -2.1 15.8, -2.0 16.8 C -1.9 22.0, -2.1 28.0, -1.9 32.2 C -1.7 33.8, -0.2 33.8, 0.1 32.1 C 0.5 27.6, 0.6 21.8, 0.6 16.8 C 0.7 15.8, 1.4 15.8, 1.6 16.8 C 1.9 23.0, 2.0 30.2, 2.4 34.4 C 2.7 36.0, 4.1 35.9, 4.4 34.2 C 4.7 29.4, 4.7 22.4, 4.5 16.8 C 4.6 15.8, 5.2 15.8, 5.4 16.6 C 5.8 21.4, 6.2 26.8, 6.6 30.8 C 6.9 32.4, 8.3 32.2, 8.4 30.4 C 8.4 25.0, 8.0 18.8, 7.6 13.6 C 8.2 12.2, 9.6 13.6, 11.4 16.4 C 12.4 17.8, 13.9 17.2, 13.5 15.5 C 12.6 11.8, 10.6 7.4, 7.8 4.4 C 6.4 2.8, 5.8 1.2, 5.4 -1.2 L 5.4 -6.0 Z" fill="#F5DACA" stroke="none"/>
+      <path d="M -5.4 -1.0 L -5.6 2.5 C -6.8 6.8, -7.2 11.2, -6.8 14.8 C -6.6 19.6, -6.3 24.4, -5.8 27.6 C -5.5 29.0, -4.1 29.0, -3.8 27.5 C -3.4 24.0, -3.3 20.0, -3.0 16.6 C -2.8 15.8, -2.1 15.8, -2.0 16.8 C -1.9 22.0, -2.1 28.0, -1.9 32.2 C -1.7 33.8, -0.2 33.8, 0.1 32.1 C 0.5 27.6, 0.6 21.8, 0.6 16.8 C 0.7 15.8, 1.4 15.8, 1.6 16.8 C 1.9 23.0, 2.0 30.2, 2.4 34.4 C 2.7 36.0, 4.1 35.9, 4.4 34.2 C 4.7 29.4, 4.7 22.4, 4.5 16.8 C 4.6 15.8, 5.2 15.8, 5.4 16.6 C 5.8 21.4, 6.2 26.8, 6.6 30.8 C 6.9 32.4, 8.3 32.2, 8.4 30.4 C 8.4 25.0, 8.0 18.8, 7.6 13.6 C 8.2 12.2, 9.6 13.6, 11.4 16.4 C 12.4 17.8, 13.9 17.2, 13.5 15.5 C 12.6 11.8, 10.6 7.4, 7.8 4.4 C 6.4 2.8, 5.8 1.2, 5.4 -1.0" fill="none" stroke="#4E4641" stroke-width="1.08" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Palm Creases (Front View) -->
+    <g id="hr-hand-palm-detail">
+      <path d="M 6.0 3.2 C 5.6 7.2, 4.2 10.2, 1.4 12.6" fill="none" stroke="#CBB5A8" stroke-width="0.72" stroke-linecap="round" opacity="0.62"/>
+      <path d="M -4.8 10.6 Q 0.4 9.0 5.4 11.0" fill="none" stroke="#CBB5A8" stroke-width="0.72" stroke-linecap="round" opacity="0.58"/>
+      <path d="M -5.4 14.8 Q 0.8 14.2 6.8 14.8" fill="none" stroke="#CBB5A8" stroke-width="0.62" stroke-linecap="round" opacity="0.45"/>
+    </g>
+    <!-- Dorsal Tendons & Knuckles (Back View) -->
+    <g id="hr-hand-back-detail">
+      <path d="M -3.0 3.4 L -3.6 13.2 M -0.2 3.2 L -0.4 14.0 M 2.6 3.6 L 2.8 14.0 M 5.2 4.6 L 5.8 13.0" fill="none" stroke="#CBB5A8" stroke-width="0.68" stroke-linecap="round" opacity="0.48"/>
+      <path d="M -5.6 14.6 Q -4.0 13.8 -2.8 14.6 M -2.4 14.6 Q -0.8 13.6 0.8 14.6 M 1.2 14.6 Q 2.8 13.6 4.4 14.6 M 4.8 14.6 Q 6.2 13.8 7.2 14.6" fill="none" stroke="#CBB5A8" stroke-width="0.68" stroke-linecap="round" opacity="0.55"/>
+    </g>
+  </defs>
+
+  <!-- 1. Back Hair Dome (full occipital coverage to nape + continuous halo sheen + parting into twin braid gathers) -->
+  <g data-plane="hair-back">
+    <path d="M 127.0 79.0 C 125.5 51.0, 141.0 42.0, 160.0 42.0 C 179.0 42.0, 194.5 51.0, 193.0 79.0 C 192.4 100.0, 189.0 119.0, 181.5 131.5 C 177.5 134.8, 173.0 133.0, 169.5 130.5 Q 160.0 127.0 150.5 130.5 C 147.0 133.0, 142.5 134.8, 138.5 131.5 C 131.0 119.0, 127.6 100.0, 127.0 79.0 Z" fill="url(#hr-hair-dome)" stroke="#1E1A20" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Subtle upper-crown matte highlight band (continuous halo, zero brow/eye look!) -->
+    <path d="M 134.5 64.5 C 144.0 57.5, 176.0 57.5, 185.5 64.5" fill="none" stroke="#8E8292" stroke-width="2.1" stroke-linecap="round" opacity="0.34"/>
+    <path d="M 139.0 62.0 C 147.0 57.0, 173.0 57.0, 181.0 62.0" fill="none" stroke="#B7ACB9" stroke-width="0.9" stroke-linecap="round" opacity="0.28"/>
+    <!-- Center parting & swept occipital hair flow toward twin-braid gathers -->
+    <path d="M 160.0 43.0 L 160.0 128.2" fill="none" stroke="#151117" stroke-width="1.05" opacity="0.56"/>
+    <path d="M 157.5 52.0 C 144.0 66.0, 137.0 96.0, 141.5 129.0 M 162.5 52.0 C 176.0 66.0, 183.0 96.0, 178.5 129.0" fill="none" stroke="#1A151B" stroke-width="0.85" stroke-linecap="round" opacity="0.38"/>
+    <path d="M 159.2 78.0 C 153.5 96.0, 149.0 114.0, 145.0 129.5 M 160.8 78.0 C 166.5 96.0, 171.0 114.0, 175.0 129.5" fill="none" stroke="#1A151B" stroke-width="0.8" stroke-linecap="round" opacity="0.34"/>
+    <!-- Fine nape wisps hugging the upper neck -->
+    <path d="M 154.0 128.8 Q 154.8 133.2 153.8 135.4 M 160.0 128.2 L 160.0 134.8 M 166.0 128.8 Q 165.2 133.2 166.2 135.4" fill="none" stroke="#1E1A20" stroke-width="0.95" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- 2. Back Skirt (Symmetric A-Line) -->
+  <g data-block="hem-bambooBack">
+    <path d="M 132.5 280.0 L 187.5 280.0 C 202.0 364.0, 210.0 456.0, 212.0 538.0 Q 160.0 546.0 108.0 538.0 C 110.0 456.0, 118.0 364.0, 132.5 280.0 Z" fill="url(#hr-skirt-back)" stroke="#181E1B" stroke-width="1.05" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 3. Pelvis & Symmetric A-Pose Legs -->
+  <g data-editorial-model="unified-pelvis-and-legs">
+    <!-- Pelvis Skin Base -->
+    <path d="M 134.0 278.0 L 186.0 278.0 C 192.0 302.0, 193.0 326.0, 189.0 342.0 Q 160.0 352.0 131.0 342.0 C 127.0 326.0, 128.0 302.0, 134.0 278.0 Z" fill="#F5DACA" stroke="none"/>
+
+    <!-- Viewer-Left Leg (strictly symmetric around x=160; NO hidden bare-foot underneath shoe!) -->
+    <g data-leg-side="left">
+      <path d="M 131.0 324.0 C 128.5 384.0, 129.0 434.0, 131.5 468.0 C 128.8 504.0, 131.0 554.0, 132.2 598.0 Q 138.0 601.5 143.8 598.0 C 145.6 554.0, 149.2 504.0, 150.5 468.0 C 154.0 430.0, 158.0 380.0, 159.0 324.0 Z" fill="url(#hr-skin-leg)" stroke="none"/>
+      <circle cx="138.0" cy="598.0" r="6.0" fill="#F5DACA" stroke="none"/>
+      <path d="M 131.0 324.0 C 128.5 384.0, 129.0 434.0, 131.5 468.0 C 128.8 504.0, 131.0 554.0, 132.2 598.0" fill="none" stroke="#4E4641" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M 159.0 324.0 C 158.0 380.0, 154.0 430.0, 150.5 468.0 C 149.2 504.0, 145.6 554.0, 143.8 598.0" fill="none" stroke="#4E4641" stroke-width="1.15" stroke-linecap="round"/>
+      <!-- Soft Knee Modeling -->
+      <ellipse cx="141.0" cy="468.0" rx="3.4" ry="4.8" fill="#FFFFFF" opacity="0.16"/>
+      <path d="M 137.0 473.2 Q 141.0 475.4 145.0 473.2" fill="none" stroke="#CBB5A8" stroke-width="0.85" stroke-linecap="round" opacity="0.46"/>
+      <!-- Standalone Unified Foot + Mary-Jane Cloth Shoe (grounded at y=636.0) -->
+      <g data-part="shoe-left">
+        <path d="M 132.0 595.0 L 144.0 595.0 L 144.6 607.5 Q 138.0 612.0 131.4 607.5 Z" fill="#F5DACA" stroke="#4E4641" stroke-width="1.05"/>
+        <path d="M 129.8 606.0 Q 138.0 613.5 146.2 606.0 C 148.0 616.0, 147.8 626.0, 146.4 630.5 Q 135.5 633.2 122.0 630.5 C 119.5 624.5, 125.0 615.0, 129.8 606.0 Z" fill="#332826" stroke="#1E1818" stroke-width="1.15" stroke-linejoin="round"/>
+        <path d="M 121.6 630.5 Q 135.5 633.2 146.4 630.5 L 145.8 635.2 Q 135.0 637.5 122.4 635.2 Z" fill="#141111" stroke="#1E1818" stroke-width="1.05" stroke-linejoin="round"/>
+        <path d="M 129.2 615.2 Q 138.0 618.2 145.6 614.8" fill="none" stroke="#1A1616" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Viewer-Right Leg (exact mirror across x=160) -->
+    <g data-leg-side="right">
+      <path d="M 189.0 324.0 C 191.5 384.0, 191.0 434.0, 188.5 468.0 C 191.2 504.0, 189.0 554.0, 187.8 598.0 Q 182.0 601.5 176.2 598.0 C 174.4 554.0, 170.8 504.0, 169.5 468.0 C 166.0 430.0, 162.0 380.0, 161.0 324.0 Z" fill="url(#hr-skin-leg)" stroke="none"/>
+      <circle cx="182.0" cy="598.0" r="6.0" fill="#F5DACA" stroke="none"/>
+      <path d="M 189.0 324.0 C 191.5 384.0, 191.0 434.0, 188.5 468.0 C 191.2 504.0, 189.0 554.0, 187.8 598.0" fill="none" stroke="#4E4641" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M 161.0 324.0 C 162.0 380.0, 166.0 430.0, 169.5 468.0 C 170.8 504.0, 174.4 554.0, 176.2 598.0" fill="none" stroke="#4E4641" stroke-width="1.15" stroke-linecap="round"/>
+      <!-- Soft Knee Modeling -->
+      <ellipse cx="179.0" cy="468.0" rx="3.4" ry="4.8" fill="#FFFFFF" opacity="0.16"/>
+      <path d="M 175.0 473.2 Q 179.0 475.4 183.0 473.2" fill="none" stroke="#CBB5A8" stroke-width="0.85" stroke-linecap="round" opacity="0.46"/>
+      <!-- Standalone Unified Foot + Mary-Jane Cloth Shoe (exact mirror, grounded at y=636.0) -->
+      <g data-part="shoe-right">
+        <path d="M 176.0 595.0 L 188.0 595.0 L 188.6 607.5 Q 182.0 612.0 175.4 607.5 Z" fill="#F5DACA" stroke="#4E4641" stroke-width="1.05"/>
+        <path d="M 173.8 606.0 Q 182.0 613.5 190.2 606.0 C 195.0 615.0, 200.5 624.5, 198.0 630.5 Q 184.5 633.2 173.6 630.5 C 172.2 626.0, 172.0 616.0, 173.8 606.0 Z" fill="#332826" stroke="#1E1818" stroke-width="1.15" stroke-linejoin="round"/>
+        <path d="M 173.6 630.5 Q 184.5 633.2 198.4 630.5 L 197.6 635.2 Q 185.0 637.5 174.2 635.2 Z" fill="#141111" stroke="#1E1818" stroke-width="1.05" stroke-linejoin="round"/>
+        <path d="M 174.4 614.8 Q 182.0 618.2 190.8 615.2" fill="none" stroke="#1A1616" stroke-width="3.2" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 4. Neck, Back Collar & Continuous Shoulder/Trapezius Base -->
+  <g data-block="collar-back-cylinder">
+    <path d="M 148.5 137.5 Q 160.0 133.5 171.5 137.5 L 171.5 148.5 L 148.5 148.5 Z" fill="#CEC5B4" stroke="#1E2421" stroke-width="0.95" stroke-linejoin="round"/>
+  </g>
+  <g data-editorial-model="unified-neck-and-shoulders">
+    <path d="M 150.5 112.0 L 150.5 136.0 C 149.0 144.0, 134.0 149.5, 118.0 154.0 L 122.0 180.0 L 198.0 180.0 L 202.0 154.0 C 186.0 149.5, 171.0 144.0, 169.5 136.0 L 169.5 112.0 Z" fill="#F5DACA" stroke="none"/>
+    <path d="M 150.5 112.0 L 150.5 136.0 M 169.5 112.0 L 169.5 136.0" fill="none" stroke="#4E4641" stroke-width="1.15" stroke-linecap="round"/>
+    <!-- Soft Chin Cast Shadow (high under chin so back nape stays clean below y=130) -->
+    <path d="M 150.8 115.0 Q 160.0 127.0 169.2 115.0 L 169.2 122.0 Q 160.0 130.0 150.8 122.0 Z" fill="#CBB5A8" opacity="0.32"/>
+  </g>
+
+  <!-- 5. Front Skirt (Symmetric Tailored A-Line with Vertical Overlap Pleat & Antique Gold Piping) -->
+  <g data-block="hem-bambooSplit">
+    <path d="M 132.0 280.0 L 188.0 280.0 C 202.5 364.0, 211.0 456.0, 213.0 540.0 Q 160.0 548.0 107.0 540.0 C 109.0 456.0, 117.5 364.0, 132.0 280.0 Z" fill="url(#hr-skirt-front)" stroke="#181E1B" stroke-width="1.15" stroke-linejoin="round"/>
+    <!-- Subtle Architectural Overlap Panel & Gold Trim -->
+    <path d="M 152.0 280.0 Q 156.0 400.0 164.0 543.0" fill="none" stroke="#16201D" stroke-width="2.0" opacity="0.55"/>
+    <path d="M 152.0 280.0 Q 156.0 400.0 164.0 543.0" fill="none" stroke="#C9A255" stroke-width="0.95" opacity="0.82"/>
+    <path d="M 181.0 342.0 Q 194.0 448.0 198.0 532.0" fill="none" stroke="#FFFDF8" stroke-width="1.05" stroke-linecap="round" opacity="0.18"/>
+    <path d="M 136.0 342.0 Q 124.0 448.0 120.0 532.0" fill="none" stroke="#0C110F" stroke-width="1.4" stroke-linecap="round" opacity="0.22"/>
+  </g>
+
+  <!-- 6. Symmetrical Tailored Mandarin Bodice Base (open armholes for seamless 1-piece shoulder skinning!) -->
+  <g data-block="bodice-bambooMandarinSuit">
+    <!-- Subtle Bottom Hem Drop Shadow -->
+    <path d="M 118.0 321.0 Q 160.0 330.0 202.0 321.0 L 200.0 326.0 Q 160.0 335.0 120.0 326.0 Z" fill="#1C1917" opacity="0.13"/>
+    <!-- Tailored Symmetrical Jacket Body aligned to shoulder slope (120,148.5) & armpit (123,193) -->
+    <path d="M 148.5 144.0 Q 134.0 146.5 120.0 148.5 C 120.5 164.0, 121.5 179.0, 123.0 193.0 C 127.0 218.0, 132.5 246.0, 131.5 268.0 C 123.5 286.0, 117.0 304.0, 117.5 320.0 Q 160.0 329.0 202.5 320.0 C 203.0 304.0, 196.5 286.0, 188.5 268.0 C 187.5 246.0, 193.0 218.0, 197.0 193.0 C 198.5 179.0, 199.5 164.0, 200.0 148.5 Q 186.0 146.5 171.5 144.0 Z" fill="url(#hr-bodice-pri)" stroke="none"/>
+    <path d="M 148.5 144.0 Q 134.0 146.5 120.0 148.5 C 120.5 164.0, 121.5 179.0, 123.0 193.0 C 127.0 218.0, 132.5 246.0, 131.5 268.0 C 123.5 286.0, 117.0 304.0, 117.5 320.0 Q 160.0 329.0 202.5 320.0 C 203.0 304.0, 196.5 286.0, 188.5 268.0 C 187.5 246.0, 193.0 218.0, 197.0 193.0 C 198.5 179.0, 199.5 164.0, 200.0 148.5 Q 186.0 146.5 171.5 144.0 Z" fill="url(#hr-jacquard)" stroke="none"/>
+    <path d="M 148.5 144.0 Q 134.0 146.5 120.0 148.5 C 120.5 164.0, 121.5 179.0, 123.0 193.0 C 127.0 218.0, 132.5 246.0, 131.5 268.0 C 123.5 286.0, 117.0 304.0, 117.5 320.0 Q 160.0 329.0 202.5 320.0 C 203.0 304.0, 196.5 286.0, 188.5 268.0 C 187.5 246.0, 193.0 218.0, 197.0 193.0 C 198.5 179.0, 199.5 164.0, 200.0 148.5 Q 186.0 146.5 171.5 144.0 Z" fill="url(#hr-torso-depth)" stroke="none"/>
+    <!-- Open-Armhole Garment Outlines (NO black wall slicing off the shoulders!) -->
+    <path d="M 148.5 144.0 Q 134.0 146.5 120.0 148.5 M 171.5 144.0 Q 186.0 146.5 200.0 148.5" fill="none" stroke="#1E2421" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M 123.0 193.0 C 127.0 218.0, 132.5 246.0, 131.5 268.0 C 123.5 286.0, 117.0 304.0, 117.5 320.0 Q 160.0 329.0 202.5 320.0 C 203.0 304.0, 196.5 286.0, 188.5 268.0 C 187.5 246.0, 193.0 218.0, 197.0 193.0" fill="none" stroke="#1E2421" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Stand Collar Neutral Foundation (front throat scoop & back nape curve live strictly in front/back layers!) -->
+    <path d="M 147.6 142.2 L 172.4 142.2 L 172.8 147.8 L 147.2 147.8 Z" fill="#F8F4EC" stroke="none"/>
+  </g>
+
+  <!-- 6b. Front-Only Placket, Mandarin V-Notch Collar & Bamboo Frog Buttons (cleanly fades out on back view!) -->
+  <g data-block="accents-bambooMandarinSuit">
+    <path d="M 148.0 137.5 L 157.0 138.6 L 160.0 142.2 L 163.0 138.6 L 172.0 137.5 L 172.8 147.8 Q 160.0 151.0 147.2 147.8 Z" fill="#F8F4EC" stroke="#1E2421" stroke-width="1.12" stroke-linejoin="round"/>
+    <path d="M 148.6 139.5 Q 160.0 142.5 171.4 139.5" fill="none" stroke="#C9A255" stroke-width="0.9" opacity="0.88"/>
+    <path d="M 160.0 150.0 C 171.0 192.0, 178.0 226.0, 176.0 268.0 Q 178.5 298.0 183.0 322.5" fill="none" stroke="#26342F" stroke-width="1.85" stroke-linecap="round"/>
+    <path d="M 160.0 150.0 C 171.0 192.0, 178.0 226.0, 176.0 268.0 Q 178.5 298.0 183.0 322.5" fill="none" stroke="#C9A255" stroke-width="0.72" stroke-linecap="round"/>
+    <!-- Princess Front Darts -->
+    <path d="M 139.0 198.0 Q 144.0 256.0 136.0 314.0 M 181.0 198.0 Q 176.0 256.0 184.0 314.0" fill="none" stroke="#CEC5B4" stroke-width="0.8" opacity="0.46"/>
+    <!-- 3 Bamboo Frog Buttons -->
+    <g>
+      <line x1="163.0" y1="190.0" x2="174.0" y2="190.0" stroke="#C9A255" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="165.8" cy="190.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+      <circle cx="171.2" cy="190.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+    </g>
+    <g>
+      <line x1="169.5" y1="224.0" x2="180.5" y2="224.0" stroke="#C9A255" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="172.3" cy="224.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+      <circle cx="177.7" cy="224.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+    </g>
+    <g>
+      <line x1="170.5" y1="262.0" x2="181.5" y2="262.0" stroke="#C9A255" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="173.3" cy="262.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+      <circle cx="178.7" cy="262.0" r="1.3" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.55"/>
+    </g>
+  </g>
+
+  <!-- 6c. Dedicated Real Back-View Tailoring, Scapula Yoke & Upward-Curving Nape Stand Collar -->
+  <g data-block="bodice-back-tailoring">
+    <!-- Subtle Back Collar Base Extension covering neutral foundation cleanly -->
+    <path d="M 146.5 144.0 L 173.5 144.0 L 173.5 150.5 L 146.5 150.5 Z" fill="#EFE9DC" stroke="none"/>
+    <!-- Unbroken High Back Stand Collar arching upward along C7 nape -->
+    <path d="M 148.0 136.6 Q 160.0 134.8 172.0 136.6 L 172.8 147.6 Q 160.0 144.2 147.2 147.6 Z" fill="#F8F4EC" stroke="#1E2421" stroke-width="1.12" stroke-linejoin="round"/>
+    <path d="M 148.6 138.8 Q 160.0 137.0 171.4 138.8" fill="none" stroke="#C9A255" stroke-width="0.85" opacity="0.82"/>
+    <!-- Back Shoulder Yoke Seam + Subtle Upper-Back Scapula Depth -->
+    <path d="M 121.0 171.0 Q 160.0 178.5 199.0 171.0" fill="none" stroke="#BEB5A7" stroke-width="1.05" opacity="0.72"/>
+    <path d="M 136.0 186.0 Q 148.0 202.0 156.0 208.0 M 184.0 186.0 Q 172.0 202.0 164.0 208.0" fill="none" stroke="#D1C8B9" stroke-width="1.15" stroke-linecap="round" opacity="0.48"/>
+    <!-- Crisp Center-Back Tailoring Seam & Back Waist Darts -->
+    <path d="M 160.0 145.0 L 160.0 322.0" fill="none" stroke="#A79E90" stroke-width="1.1" opacity="0.72"/>
+    <path d="M 141.0 174.0 Q 146.5 246.0 137.0 315.0 M 179.0 174.0 Q 173.5 246.0 183.0 315.0" fill="none" stroke="#B7AEA0" stroke-width="0.92" opacity="0.65"/>
+  </g>
+
+  <!-- 7. Seamless A-Pose Left Arm (pivot 121,162 -> elbow 95.7,231.6 -> wrist 71.8,297.4; ZERO cap stroke!) -->
+  <g data-tryon-wrist-stub="left">
+    <path d="M 76.5 288.5 L 81.2 290.2 L 77.2 301.0 Q 71.8 303.0 66.8 298.8 L 70.8 288.0 Z" fill="#F5DACA" stroke="none"/>
+    <path d="M 70.8 288.0 L 66.8 298.8 M 81.2 290.2 L 77.2 301.0" fill="none" stroke="#4E4641" stroke-width="1.08" stroke-linecap="round"/>
+  </g>
+  <g data-block="sleeve-tailored-left">
+    <g transform="translate(121.0 162.0) rotate(20)">
+      <!-- Feathered Inner Shoulder Bridge (merges seamlessly into bodice with ZERO sticker cap!) -->
+      <g mask="url(#hr-sleeve-mask-l)">
+        <path d="M -5.8 -12.6 C 1.5 -14.2, 11.0 -10.5, 17.5 -2.5 L 18.0 26.5 L 12.5 28.5 L 10.6 74.0 L 8.6 141.0 Q 0 144.0 -8.6 141.0 L -10.6 74.0 L -13.0 0.0 C -12.6 -7.2, -9.6 -11.4, -5.8 -12.6 Z" fill="url(#hr-sleeve-grad)"/>
+        <path d="M -5.8 -12.6 C 1.5 -14.2, 11.0 -10.5, 17.5 -2.5 L 18.0 26.5 L 12.5 28.5 L 10.6 74.0 L 8.6 141.0 Q 0 144.0 -8.6 141.0 L -10.6 74.0 L -13.0 0.0 C -12.6 -7.2, -9.6 -11.4, -5.8 -12.6 Z" fill="url(#hr-jacquard)"/>
+      </g>
+      <!-- Outer & Underarm Silhouette Outline Only (joins bodice at (-5.8,-12.6) & (12.5,28.5)) -->
+      <path d="M -5.8 -12.6 C -9.6 -11.4, -12.6 -7.2, -13.0 0.0 L -10.6 74.0 L -8.6 141.0 Q 0 144.0 8.6 141.0 L 10.6 74.0 L 12.5 28.5" fill="none" stroke="#1E2421" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Soft Underarm Fabric Fold + Sleeve Highlight & Cuff Band -->
+      <path d="M 6.5 23.0 Q 10.0 26.0 12.5 28.5" fill="none" stroke="#ACA291" stroke-width="0.72" stroke-linecap="round" opacity="0.52"/>
+      <line x1="-4.5" y1="8.0" x2="-3.0" y2="128.0" stroke="#FFFDF8" stroke-width="1.2" opacity="0.34"/>
+      <line x1="-8.8" y1="132.0" x2="8.8" y2="132.0" stroke="#26342F" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="-4.2" cy="132.0" r="1.45" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.6"/>
+      <path d="M -5.0 72.0 Q 0 74.0 5.0 72.0" fill="none" stroke="#CEC5B4" stroke-width="0.85" opacity="0.55"/>
+    </g>
+  </g>
+  <!-- Left Hand: Palm facing viewer (thumbs outward) for Front; Dorsal back facing viewer (thumbs inward) for Back -->
+  <g data-tryon-hand-asset="front" data-side="left" transform="translate(71.8 297.4) rotate(20) scale(-1 1)">
+    <use href="#hr-hand-shape"/>
+    <use href="#hr-hand-palm-detail"/>
+  </g>
+  <g data-tryon-hand-back="true" data-side="left" transform="translate(71.8 297.4) rotate(20)">
+    <use href="#hr-hand-shape"/>
+    <use href="#hr-hand-back-detail"/>
+  </g>
+
+  <!-- 8. Seamless A-Pose Right Arm (exact mirror: 199,162 -> 224.3,231.6 -> 248.2,297.4; ZERO cap stroke!) -->
+  <g data-tryon-wrist-stub="right">
+    <path d="M 243.5 288.5 L 238.8 290.2 L 242.8 301.0 Q 248.2 303.0 253.2 298.8 L 249.2 288.0 Z" fill="#F5DACA" stroke="none"/>
+    <path d="M 249.2 288.0 L 253.2 298.8 M 238.8 290.2 L 242.8 301.0" fill="none" stroke="#4E4641" stroke-width="1.08" stroke-linecap="round"/>
+  </g>
+  <g data-block="sleeve-tailored-right">
+    <g transform="translate(199.0 162.0) rotate(-20)">
+      <g mask="url(#hr-sleeve-mask-r)">
+        <path d="M 5.8 -12.6 C -1.5 -14.2, -11.0 -10.5, -17.5 -2.5 L -18.0 26.5 L -12.5 28.5 L -10.6 74.0 L -8.6 141.0 Q 0 144.0 8.6 141.0 L 10.6 74.0 L 13.0 0.0 C 12.6 -7.2, 9.6 -11.4, 5.8 -12.6 Z" fill="url(#hr-sleeve-grad)"/>
+        <path d="M 5.8 -12.6 C -1.5 -14.2, -11.0 -10.5, -17.5 -2.5 L -18.0 26.5 L -12.5 28.5 L -10.6 74.0 L -8.6 141.0 Q 0 144.0 8.6 141.0 L 10.6 74.0 L 13.0 0.0 C 12.6 -7.2, 9.6 -11.4, 5.8 -12.6 Z" fill="url(#hr-jacquard)"/>
+      </g>
+      <path d="M 5.8 -12.6 C 9.6 -11.4, 12.6 -7.2, 13.0 0.0 L 10.6 74.0 L 8.6 141.0 Q 0 144.0 -8.6 141.0 L -10.6 74.0 L -12.5 28.5" fill="none" stroke="#1E2421" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M -6.5 23.0 Q -10.0 26.0 -12.5 28.5" fill="none" stroke="#ACA291" stroke-width="0.72" stroke-linecap="round" opacity="0.52"/>
+      <line x1="4.5" y1="8.0" x2="3.0" y2="128.0" stroke="#FFFDF8" stroke-width="1.2" opacity="0.34"/>
+      <line x1="-8.8" y1="132.0" x2="8.8" y2="132.0" stroke="#26342F" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="4.2" cy="132.0" r="1.45" fill="url(#hr-gold)" stroke="#1E2421" stroke-width="0.6"/>
+      <path d="M -5.0 72.0 Q 0 74.0 5.0 72.0" fill="none" stroke="#CEC5B4" stroke-width="0.85" opacity="0.55"/>
+    </g>
+  </g>
+  <!-- Right Hand: Exact anatomical mirror (Front Palm thumbs outward, Back Dorsal thumbs inward) -->
+  <g data-tryon-hand-asset="front" data-side="right" transform="translate(248.2 297.4) rotate(-20)">
+    <use href="#hr-hand-shape"/>
+    <use href="#hr-hand-palm-detail"/>
+  </g>
+  <g data-tryon-hand-back="true" data-side="right" transform="translate(248.2 297.4) rotate(-20) scale(-1 1)">
+    <use href="#hr-hand-shape"/>
+    <use href="#hr-hand-back-detail"/>
+  </g>
+
+  <!-- 9. Symmetrical Twin Braids (zero baked rotation!) -->
+  <g data-plane="hair-chest-drape">
+    <g data-braid-side="left">
+      <path d="M 134.0 100.0 C 128.0 104.0, 128.8 111.0, 134.8 115.0 Q 134.4 108.0 134.0 100.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 100.0 C 140.0 104.0, 139.2 111.0, 133.2 115.0 Q 133.6 108.0 134.0 100.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 114.5 C 128.2 118.5, 129.0 125.5, 133.2 129.5 Q 134.6 122.5 134.0 114.5 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 114.5 C 139.8 118.5, 139.0 125.5, 134.8 129.5 Q 133.4 122.5 134.0 114.5 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 129.0 C 128.6 133.0, 129.4 140.0, 134.8 144.0 Q 134.4 137.0 134.0 129.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 129.0 C 139.4 133.0, 138.6 140.0, 133.2 144.0 Q 133.6 137.0 134.0 129.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 143.5 C 129.0 147.5, 129.8 154.5, 133.2 158.5 Q 134.6 151.5 134.0 143.5 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 143.5 C 139.0 147.5, 138.2 154.5, 134.8 158.5 Q 133.4 151.5 134.0 143.5 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 158.0 C 129.6 162.0, 130.2 169.0, 134.8 173.0 Q 134.4 166.0 134.0 158.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 134.0 158.0 C 138.4 162.0, 137.8 169.0, 133.2 173.0 Q 133.6 166.0 134.0 158.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <rect x="129.6" y="172.0" width="8.8" height="3.8" rx="1.6" fill="#C84B31" stroke="#1E1A20" stroke-width="1.0"/>
+      <path d="M 130.4 175.8 C 129.4 183.0, 131.6 191.0, 134.0 196.0 C 136.4 191.0, 138.6 183.0, 137.6 175.8 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.1"/>
+      <path d="M 133.2 175.6 L 131.8 182.6 M 134.8 175.6 L 136.4 182.2" fill="none" stroke="#C84B31" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+    <g data-braid-side="right">
+      <path d="M 186.0 100.0 C 180.0 104.0, 180.8 111.0, 186.8 115.0 Q 186.4 108.0 186.0 100.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 100.0 C 192.0 104.0, 191.2 111.0, 185.2 115.0 Q 185.6 108.0 186.0 100.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 114.5 C 180.2 118.5, 181.0 125.5, 185.2 129.5 Q 186.6 122.5 186.0 114.5 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 114.5 C 191.8 118.5, 191.0 125.5, 186.8 129.5 Q 185.4 122.5 186.0 114.5 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 129.0 C 180.6 133.0, 181.4 140.0, 186.8 144.0 Q 186.4 137.0 186.0 129.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 129.0 C 191.4 133.0, 190.6 140.0, 185.2 144.0 Q 185.6 137.0 186.0 129.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 143.5 C 181.0 147.5, 181.8 154.5, 185.2 158.5 Q 186.6 151.5 186.0 143.5 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 143.5 C 191.0 147.5, 190.2 154.5, 186.8 158.5 Q 185.4 151.5 186.0 143.5 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 158.0 C 181.6 162.0, 182.2 169.0, 186.8 173.0 Q 186.4 166.0 186.0 158.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.12"/>
+      <path d="M 186.0 158.0 C 190.4 162.0, 189.8 169.0, 185.2 173.0 Q 185.6 166.0 186.0 158.0 Z" fill="#211B20" stroke="#1E1A20" stroke-width="1.12"/>
+      <rect x="181.6" y="172.0" width="8.8" height="3.8" rx="1.6" fill="#C84B31" stroke="#1E1A20" stroke-width="1.0"/>
+      <path d="M 182.4 175.8 C 181.4 183.0, 183.6 191.0, 186.0 196.0 C 188.4 191.0, 190.6 183.0, 189.6 175.8 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.1"/>
+      <path d="M 185.2 175.6 L 183.6 182.2 M 186.8 175.6 L 188.2 182.6" fill="none" stroke="#C84B31" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- 10. Upright Symmetrical Head & Cleanly Separated Facial Rig Layers -->
+  <g data-plane="head-and-front-hair">
+    <g data-part="head-heart">
+      <path d="M 135.5 81.0 C 129.5 81.0, 129.0 95.5, 136.0 96.5" fill="#F5DACA" stroke="#232126" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M 184.5 81.0 C 190.5 81.0, 191.0 95.5, 184.0 96.5" fill="#F5DACA" stroke="#232126" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M 160.0 49.0 C 186.0 49.0, 188.0 74.5, 184.5 92.0 C 180.0 109.5, 168.5 121.0, 160.0 122.5 C 151.5 121.0, 140.0 109.5, 135.5 92.0 C 132.0 74.5, 134.0 49.0, 160.0 49.0 Z" fill="#F5DACA" stroke="#232126" stroke-width="1.35" stroke-linejoin="round"/>
+    </g>
+    <g data-part="eyes-serene">
+      <defs>
+        <clipPath id="hr-eye-l"><path d="M 143.2 85.0 Q 149.0 81.2 154.8 85.0 Q 149.0 88.2 143.2 85.0 Z"/></clipPath>
+        <clipPath id="hr-eye-r"><path d="M 165.2 85.0 Q 171.0 81.2 176.8 85.0 Q 171.0 88.2 165.2 85.0 Z"/></clipPath>
+      </defs>
+      <path d="M 143.2 85.0 Q 149.0 81.2 154.8 85.0 Q 149.0 88.2 143.2 85.0 Z" fill="#FFFFFF"/>
+      <path d="M 165.2 85.0 Q 171.0 81.2 176.8 85.0 Q 171.0 88.2 165.2 85.0 Z" fill="#FFFFFF"/>
+      <g data-part="iris-left" clip-path="url(#hr-eye-l)">
+        <circle cx="149.0" cy="84.9" r="3.35" fill="#3B3442"/>
+        <circle cx="149.0" cy="85.5" r="2.7" fill="#625D68" opacity="0.28"/>
+        <circle cx="149.0" cy="84.9" r="1.65" fill="#141418"/>
+        <circle cx="150.1" cy="83.7" r="0.95" fill="#FFFFFF"/>
+      </g>
+      <g data-part="iris-right" clip-path="url(#hr-eye-r)">
+        <circle cx="171.0" cy="84.9" r="3.35" fill="#3B3442"/>
+        <circle cx="171.0" cy="85.5" r="2.7" fill="#625D68" opacity="0.28"/>
+        <circle cx="171.0" cy="84.9" r="1.65" fill="#141418"/>
+        <circle cx="172.1" cy="83.7" r="0.95" fill="#FFFFFF"/>
+      </g>
+      <path d="M 142.4 85.2 Q 149.0 80.9 155.2 85.2" fill="none" stroke="#232126" stroke-width="1.85" stroke-linecap="round"/>
+      <path d="M 164.8 85.2 Q 171.0 80.9 177.6 85.2" fill="none" stroke="#232126" stroke-width="1.85" stroke-linecap="round"/>
+      <path d="M 144.2 79.8 Q 149.0 78.3 153.8 80.0" fill="none" stroke="#CBB5A8" stroke-width="0.88" stroke-linecap="round" opacity="0.78"/>
+      <path d="M 166.2 80.0 Q 171.0 78.3 175.8 79.8" fill="none" stroke="#CBB5A8" stroke-width="0.88" stroke-linecap="round" opacity="0.78"/>
+    </g>
+    <path data-part="brow-left" d="M 142.5 76.6 Q 148.8 75.4 155.0 76.8" fill="none" stroke="#1C171B" stroke-width="1.95" stroke-linecap="round"/>
+    <path data-part="brow-right" d="M 165.0 76.8 Q 171.2 75.4 177.5 76.6" fill="none" stroke="#1C171B" stroke-width="1.95" stroke-linecap="round"/>
+    <path d="M 160.2 86.0 L 161.6 95.2 L 158.6 96.4 Z" fill="#CBB5A8" opacity="0.4"/>
+    <path d="M 157.8 95.8 Q 160.0 97.4 162.2 95.8" fill="none" stroke="#232126" stroke-width="1.15" stroke-linecap="round" opacity="0.75"/>
+    <g data-part="mouth-static">
+      <path d="M 152.5 105.6 Q 160.0 107.4 167.5 105.6 Q 160.0 112.4 152.5 105.6 Z" fill="#FFFFFF" stroke="#232126" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M 155.0 110.5 Q 160.0 112.4 165.0 110.5" fill="none" stroke="#B8545B" stroke-width="1.45" stroke-linecap="round"/>
+    </g>
+    <g data-hair="twinBraids-front">
+      <path d="M 131.5 92.0 C 126.5 58.0, 142.5 43.0, 160.0 43.5 C 177.5 43.0, 193.5 58.0, 188.5 92.0 C 183.0 74.0, 173.0 65.0, 160.0 62.0 C 147.0 65.0, 137.0 74.0, 131.5 92.0 Z" fill="#292228" stroke="#1E1A20" stroke-width="1.35" stroke-linejoin="round"/>
+      <path d="M 160.0 44.5 L 160.0 62.0" stroke="#1A151B" stroke-width="0.95" opacity="0.4"/>
+      <path d="M 143.0 56.0 Q 151.5 51.0 158.0 54.0 M 177.0 56.0 Q 168.5 51.0 162.0 54.0" fill="none" stroke="#5A525C" stroke-width="1.2" stroke-linecap="round" opacity="0.44"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "@vectordance/character-assets",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Declarative character asset manifests, semantic color tokens, and expression presets for @vectordance/character-engine.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "peerDependencies": {
+    "@vectordance/character-engine": "workspace:*"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "VectorDance AI",
+  "description": "AI-driven Video-to-Motion-to-Vector character animation workstation transforming human dance into reusable Motion Data and stylized SVG choreography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
